@@ -9,7 +9,7 @@ class Student:
         return self.__student_id
 
     def get_name(self):
-        return self.__name
+        return self.__nam
 
     def enroll_student(self):
         if self.__is_enrolled:
